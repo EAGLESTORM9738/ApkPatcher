@@ -59,6 +59,7 @@ class CustomArgumentParser(M.argparse.ArgumentParser):
   -l, {C.C}--Load_Modules    {C.Y} ➸ {C.G}Path of Xposed & LSP Module {C.P}( Currently Not Supported XSharedPreferences Module ) {C.OG}
   -p, {C.C}--Pairip          {C.Y} ➸ {C.G}Pairip CERT SSL Bypass {C.OG}
   -P, {C.C}--Purchase        {C.Y} ➸ {C.G}Purchase / Paid / Price {C.OG}
+  -pub, {C.C}--Pubscale      {C.Y} ➸ {C.G}Pubscale Fraud Bypass ( FreeCoin / WolfCash ) {C.OG}
   -r, {C.C}--Random_Info     {C.Y} ➸ {C.G}Fake Device Info {C.OG}
   -rmads, {C.C}--Remove_Ads  {C.Y} ➸ {C.G}Bypass Ads {C.OG}
   -rmss, {C.C}--Remove_SS    {C.Y} ➸ {C.G}Bypass Screenshot Restriction {C.OG}
@@ -131,7 +132,11 @@ class CustomArgumentParser(M.argparse.ArgumentParser):
 
 {Tag.replace("Tag", "Telegram / Plus Patch")}
 
-{C.INFO} Telegram / Plus Patch Flag: {C.OG}-t{EX}-t\n"""
+{C.INFO} Telegram / Plus Patch Flag: {C.OG}-t{EX}-t
+
+{Tag.replace("Tag", "Pubscale Patch")}
+
+{C.INFO} Pubscale Fraud Bypass Flag: {C.OG}-pub{EX}-pub\n"""
             )
 
         else:
@@ -251,6 +256,13 @@ def parse_arguments():
     parser.add_argument(
         '-P',
         '--Purchase',
+        action='store_true',
+        help=M.argparse.SUPPRESS
+    )
+
+    parser.add_argument(
+        '-pub',
+        '--Pubscale',
         action='store_true',
         help=M.argparse.SUPPRESS
     )
